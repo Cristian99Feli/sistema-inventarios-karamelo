@@ -1,42 +1,61 @@
-# Sistema de Inventarios
+---
+# Sistema de Inventarios Karamelo
 
-Proyecto de Grado – Desarrollo de Software  
-Universidad UNICUCES
+Proyecto Universitario – Sustentación de Grado  
+Tecnología en Desarrollo de Software  
+UNICUCES – 2026
 
 ---
 
-## 📌 Descripción general
+## 📘 Descripción del Proyecto
 
-El **Sistema de Inventarios** es una aplicación web desarrollada como proyecto de grado, cuyo objetivo es facilitar la gestión, control y trazabilidad de productos dentro de una organización.
+El **Sistema de Inventarios Karamelo** es una aplicación web desarrollada como **Proyecto de Grado** para optar al título de **Tecnólogo en Desarrollo de Software** en la institución **UNICUCES**.
 
-El sistema permite administrar productos, categorías, usuarios, despachos y devoluciones, incorporando mecanismos modernos como autenticación por roles y el uso de códigos QR para optimizar los procesos operativos.
+El sistema está diseñado para optimizar la gestión, control y trazabilidad de inventarios dentro de una organización, permitiendo el registro de productos, categorías, usuarios, despachos y devoluciones, apoyándose en tecnologías modernas y buenas prácticas de desarrollo de software.
 
-La solución está construida bajo una arquitectura **Frontend / Backend desacoplada**, siguiendo buenas prácticas de desarrollo de software.
+La solución implementa una arquitectura **Frontend / Backend desacoplada**, con control de acceso por roles y uso de códigos QR para facilitar la identificación y operación sobre los productos.
+
+Este repositorio se publica con fines **exclusivamente académicos**, para revisión técnica por parte de los tutores y jurados.
 
 ---
 
-## 🎯 Funcionalidades principales
+## 🎯 Objetivo General
 
-- Autenticación de usuarios con control de roles (Administrador / Usuario)
+Desarrollar un sistema web de inventarios que permita administrar de forma eficiente los productos, usuarios y movimientos logísticos, garantizando trazabilidad, control y facilidad de uso mediante una interfaz moderna y segura.
+
+---
+
+## 🧩 Funcionalidades Principales
+
+- Autenticación de usuarios mediante JWT
+- Control de roles (Administrador / Usuario)
 - Gestión de productos y categorías
-- Generación e impresión de códigos QR
-- Escaneo de códigos QR para consulta rápida
-- Registro y control de despachos
+- Generación, impresión y lectura de códigos QR
+- Registro de despachos de productos
 - Registro de devoluciones
-- Historial de operaciones con exportación a Excel
-- Interfaz con tema claro y oscuro
-- Persistencia de datos en base de datos relacional
+- Historial de movimientos con exportación a Excel
+- Interfaz con soporte para tema claro y oscuro
+- Persistencia de información en base de datos relacional
 
 ---
 
-## 🧩 Tecnologías utilizadas
+## 🏗️ Arquitectura del Sistema
+
+El proyecto está dividido en dos componentes principales:
+
+- **Backend**: API REST encargada de la lógica de negocio, autenticación y acceso a datos.
+- **Frontend**: Aplicación web encargada de la interfaz de usuario y la interacción con la API.
+
+---
+
+## 🧩 Tecnologías Utilizadas
 
 ### Backend
 - Python
 - FastAPI
 - SQLAlchemy
 - JWT (JSON Web Tokens)
-- Base de datos relacional (PostgreSQL)
+- Base de datos relacional (PostgreSQL o SQLite)
 - Uvicorn
 
 ### Frontend
@@ -48,10 +67,10 @@ La solución está construida bajo una arquitectura **Frontend / Backend desacop
 
 ---
 
-## 🗂️ Estructura del proyecto
+## 📁 Estructura del Proyecto
 
 ```text
-sistema-inventarios/
+sistema-inventarios-karamelo/
 ├── backend/
 │   ├── app/
 │   ├── main.py
@@ -62,3 +81,126 @@ sistema-inventarios/
 │   ├── package.json
 │   └── ...
 └── README.md
+---
+```
+---
+
+## ▶️ Inicialización del Proyecto
+
+### 📋 Requisitos Previos
+
+* Git
+* Node.js v18 o superior
+* Python 3.10 o superior
+* Gestor de paquetes `npm`
+* Sistema operativo Windows o Linux
+
+---
+```
+## 🚀 Inicialización del Backend
+
+### 1️⃣ Ingresar a la carpeta backend
+
+```bash
+cd backend
+```
+
+### 2️⃣ Crear entorno virtual
+
+```bash
+python -m venv venv
+```
+
+### 3️⃣ Activar entorno virtual
+
+#### Windows
+
+```bash
+venv\Scripts\activate
+```
+
+#### Linux / macOS
+
+```bash
+source venv/bin/activate
+```
+
+### 4️⃣ Instalar dependencias
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5️⃣ Ejecutar el servidor
+
+```bash
+uvicorn main:app --reload
+```
+
+📍 El backend quedará disponible en:
+
+```text
+http://127.0.0.1:8000
+```
+
+---
+
+## 🌐 Inicialización del Frontend
+
+### 1️⃣ Ingresar a la carpeta frontend
+
+```bash
+cd frontend
+```
+
+### 2️⃣ Instalar dependencias
+
+```bash
+npm install
+```
+
+### 3️⃣ Ejecutar la aplicación
+
+```bash
+npm run dev
+```
+
+📍 El frontend quedará disponible en:
+
+```text
+http://localhost:3000
+```
+
+---
+
+## 🔐 Consideraciones de Seguridad
+
+* La autenticación se gestiona mediante JWT.
+* Las variables sensibles se manejan mediante archivos `.env` (no incluidos en el repositorio).
+* El acceso a módulos críticos está restringido por roles.
+* No se versionan dependencias ni entornos virtuales.
+
+---
+
+## 👨‍🎓 Autores
+
+* **Cristian Felipe Aguilera Rodríguez**
+* **Cristian David Ballesteros Giraldo**
+
+Estudiantes del programa
+**Tecnología en Desarrollo de Software – UNICUCES**
+
+---
+
+## 🎓 Contexto Académico
+
+Este proyecto corresponde a la **Sustentación de Trabajo de Grado**, presentado en el año **2026**, como requisito para optar al título de **Tecnólogo en Desarrollo de Software** en la institución **UNICUCES**.
+
+---
+
+## 📄 Licencia y Uso
+
+Repositorio publicado únicamente con fines académicos.
+No destinado para uso comercial.
+
+---
