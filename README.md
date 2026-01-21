@@ -116,7 +116,7 @@ python -m venv venv
 #### Windows
 
 ```bash
-venv\Scripts\activate
+env\Scripts\activate
 ```
 
 #### Linux / macOS
@@ -134,7 +134,7 @@ pip install -r requirements.txt
 ### 5️⃣ Ejecutar el servidor
 
 ```bash
-uvicorn main:app --reload
+uvicorn app.main:app --reload
 ```
 
 📍 El backend quedará disponible en:
